@@ -1,7 +1,7 @@
 project(
   'vk-dynamic',
   ['c', 'cpp'],
-  version: '1.4.369',
+  version: '1.4.370',
   default_options: ['cpp_std=c++17']
 )
 
