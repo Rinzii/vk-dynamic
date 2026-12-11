@@ -1,4 +1,4 @@
-VK_DYN_VER = "1.4.370"
+VK_DYN_VER = "1.4.371"
 
     newoption {
     trigger = "vk-dynamic-no-prototypes",
